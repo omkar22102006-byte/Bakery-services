@@ -1,0 +1,6 @@
+{
+  "name": "Maida & Mint",
+  "description": "An artisanal pastel bakery income and expense ledger built for Indian Rupees (INR), with iconic patisserie visuals, category insights, and printable reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
